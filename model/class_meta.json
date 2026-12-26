@@ -1,0 +1,608 @@
+[
+  {
+    "index": 0,
+    "en": "apple_pie",
+    "zh": "苹果派",
+    "kcal_per_100g": 265
+  },
+  {
+    "index": 1,
+    "en": "baby_back_ribs",
+    "zh": "烤猪肋排",
+    "kcal_per_100g": 320
+  },
+  {
+    "index": 2,
+    "en": "baklava",
+    "zh": "果仁蜜饼",
+    "kcal_per_100g": 430
+  },
+  {
+    "index": 3,
+    "en": "beef_carpaccio",
+    "zh": "生牛肉薄片",
+    "kcal_per_100g": 150
+  },
+  {
+    "index": 4,
+    "en": "beef_tartare",
+    "zh": "鞑靼生牛肉",
+    "kcal_per_100g": 200
+  },
+  {
+    "index": 5,
+    "en": "beet_salad",
+    "zh": "甜菜沙拉",
+    "kcal_per_100g": 90
+  },
+  {
+    "index": 6,
+    "en": "beignets",
+    "zh": "法式炸面球",
+    "kcal_per_100g": 380
+  },
+  {
+    "index": 7,
+    "en": "bibimbap",
+    "zh": "石锅拌饭",
+    "kcal_per_100g": 150
+  },
+  {
+    "index": 8,
+    "en": "bread_pudding",
+    "zh": "面包布丁",
+    "kcal_per_100g": 250
+  },
+  {
+    "index": 9,
+    "en": "breakfast_burrito",
+    "zh": "早餐卷饼",
+    "kcal_per_100g": 220
+  },
+  {
+    "index": 10,
+    "en": "bruschetta",
+    "zh": "意式烤面包片",
+    "kcal_per_100g": 210
+  },
+  {
+    "index": 11,
+    "en": "caesar_salad",
+    "zh": "凯撒沙拉",
+    "kcal_per_100g": 190
+  },
+  {
+    "index": 12,
+    "en": "cannoli",
+    "zh": "奶油甜馅煎饼卷",
+    "kcal_per_100g": 350
+  },
+  {
+    "index": 13,
+    "en": "caprese_salad",
+    "zh": "卡普里沙拉",
+    "kcal_per_100g": 180
+  },
+  {
+    "index": 14,
+    "en": "carrot_cake",
+    "zh": "胡萝卜蛋糕",
+    "kcal_per_100g": 380
+  },
+  {
+    "index": 15,
+    "en": "ceviche",
+    "zh": "秘鲁腌海鲜",
+    "kcal_per_100g": 110
+  },
+  {
+    "index": 16,
+    "en": "cheesecake",
+    "zh": "芝士蛋糕",
+    "kcal_per_100g": 320
+  },
+  {
+    "index": 17,
+    "en": "cheese_plate",
+    "zh": "奶酪拼盘",
+    "kcal_per_100g": 350
+  },
+  {
+    "index": 18,
+    "en": "chicken_curry",
+    "zh": "咖喱鸡",
+    "kcal_per_100g": 150
+  },
+  {
+    "index": 19,
+    "en": "chicken_quesadilla",
+    "zh": "鸡肉墨西哥饼",
+    "kcal_per_100g": 260
+  },
+  {
+    "index": 20,
+    "en": "chicken_wings",
+    "zh": "炸鸡翅",
+    "kcal_per_100g": 290
+  },
+  {
+    "index": 21,
+    "en": "chocolate_cake",
+    "zh": "巧克力蛋糕",
+    "kcal_per_100g": 370
+  },
+  {
+    "index": 22,
+    "en": "chocolate_mousse",
+    "zh": "巧克力慕斯",
+    "kcal_per_100g": 280
+  },
+  {
+    "index": 23,
+    "en": "churros",
+    "zh": "西班牙油条",
+    "kcal_per_100g": 400
+  },
+  {
+    "index": 24,
+    "en": "clam_chowder",
+    "zh": "蛤蜊浓汤",
+    "kcal_per_100g": 100
+  },
+  {
+    "index": 25,
+    "en": "club_sandwich",
+    "zh": "总汇三明治",
+    "kcal_per_100g": 250
+  },
+  {
+    "index": 26,
+    "en": "crab_cakes",
+    "zh": "蟹肉饼",
+    "kcal_per_100g": 230
+  },
+  {
+    "index": 27,
+    "en": "creme_brulee",
+    "zh": "焦糖布丁",
+    "kcal_per_100g": 300
+  },
+  {
+    "index": 28,
+    "en": "croque_madame",
+    "zh": "法式火腿芝士吐司",
+    "kcal_per_100g": 280
+  },
+  {
+    "index": 29,
+    "en": "cup_cakes",
+    "zh": "纸杯蛋糕",
+    "kcal_per_100g": 350
+  },
+  {
+    "index": 30,
+    "en": "deviled_eggs",
+    "zh": "恶魔蛋",
+    "kcal_per_100g": 200
+  },
+  {
+    "index": 31,
+    "en": "donuts",
+    "zh": "甜甜圈",
+    "kcal_per_100g": 420
+  },
+  {
+    "index": 32,
+    "en": "dumplings",
+    "zh": "饺子",
+    "kcal_per_100g": 220
+  },
+  {
+    "index": 33,
+    "en": "edamame",
+    "zh": "毛豆",
+    "kcal_per_100g": 120
+  },
+  {
+    "index": 34,
+    "en": "eggs_benedict",
+    "zh": "班尼迪克蛋",
+    "kcal_per_100g": 220
+  },
+  {
+    "index": 35,
+    "en": "escargots",
+    "zh": "蒜香蜗牛",
+    "kcal_per_100g": 190
+  },
+  {
+    "index": 36,
+    "en": "falafel",
+    "zh": "鹰嘴豆丸子",
+    "kcal_per_100g": 330
+  },
+  {
+    "index": 37,
+    "en": "filet_mignon",
+    "zh": "菲力牛排",
+    "kcal_per_100g": 250
+  },
+  {
+    "index": 38,
+    "en": "fish_and_chips",
+    "zh": "炸鱼薯条",
+    "kcal_per_100g": 280
+  },
+  {
+    "index": 39,
+    "en": "foie_gras",
+    "zh": "鹅肝",
+    "kcal_per_100g": 460
+  },
+  {
+    "index": 40,
+    "en": "french_fries",
+    "zh": "薯条",
+    "kcal_per_100g": 310
+  },
+  {
+    "index": 41,
+    "en": "french_onion_soup",
+    "zh": "法式洋葱汤",
+    "kcal_per_100g": 90
+  },
+  {
+    "index": 42,
+    "en": "french_toast",
+    "zh": "法式吐司",
+    "kcal_per_100g": 270
+  },
+  {
+    "index": 43,
+    "en": "fried_calamari",
+    "zh": "炸鱿鱼圈",
+    "kcal_per_100g": 250
+  },
+  {
+    "index": 44,
+    "en": "fried_rice",
+    "zh": "炒饭",
+    "kcal_per_100g": 180
+  },
+  {
+    "index": 45,
+    "en": "frozen_yogurt",
+    "zh": "冻酸奶",
+    "kcal_per_100g": 130
+  },
+  {
+    "index": 46,
+    "en": "garlic_bread",
+    "zh": "蒜香面包",
+    "kcal_per_100g": 350
+  },
+  {
+    "index": 47,
+    "en": "gnocchi",
+    "zh": "意式土豆团子",
+    "kcal_per_100g": 160
+  },
+  {
+    "index": 48,
+    "en": "greek_salad",
+    "zh": "希腊沙拉",
+    "kcal_per_100g": 130
+  },
+  {
+    "index": 49,
+    "en": "grilled_cheese_sandwich",
+    "zh": "烤芝士三明治",
+    "kcal_per_100g": 330
+  },
+  {
+    "index": 50,
+    "en": "grilled_salmon",
+    "zh": "烤三文鱼",
+    "kcal_per_100g": 200
+  },
+  {
+    "index": 51,
+    "en": "guacamole",
+    "zh": "牛油果酱",
+    "kcal_per_100g": 160
+  },
+  {
+    "index": 52,
+    "en": "gyoza",
+    "zh": "煎饺",
+    "kcal_per_100g": 240
+  },
+  {
+    "index": 53,
+    "en": "hamburger",
+    "zh": "汉堡",
+    "kcal_per_100g": 250
+  },
+  {
+    "index": 54,
+    "en": "hot_and_sour_soup",
+    "zh": "酸辣汤",
+    "kcal_per_100g": 60
+  },
+  {
+    "index": 55,
+    "en": "hot_dog",
+    "zh": "热狗",
+    "kcal_per_100g": 290
+  },
+  {
+    "index": 56,
+    "en": "huevos_rancheros",
+    "zh": "墨西哥式煎蛋",
+    "kcal_per_100g": 180
+  },
+  {
+    "index": 57,
+    "en": "hummus",
+    "zh": "鹰嘴豆泥",
+    "kcal_per_100g": 170
+  },
+  {
+    "index": 58,
+    "en": "ice_cream",
+    "zh": "冰淇淋",
+    "kcal_per_100g": 210
+  },
+  {
+    "index": 59,
+    "en": "lasagna",
+    "zh": "千层面",
+    "kcal_per_100g": 190
+  },
+  {
+    "index": 60,
+    "en": "lobster_bisque",
+    "zh": "龙虾浓汤",
+    "kcal_per_100g": 120
+  },
+  {
+    "index": 61,
+    "en": "lobster_roll_sandwich",
+    "zh": "龙虾卷",
+    "kcal_per_100g": 210
+  },
+  {
+    "index": 62,
+    "en": "macaroni_and_cheese",
+    "zh": "芝士通心粉",
+    "kcal_per_100g": 200
+  },
+  {
+    "index": 63,
+    "en": "macarons",
+    "zh": "马卡龙",
+    "kcal_per_100g": 400
+  },
+  {
+    "index": 64,
+    "en": "miso_soup",
+    "zh": "味噌汤",
+    "kcal_per_100g": 40
+  },
+  {
+    "index": 65,
+    "en": "mussels",
+    "zh": "青口贝",
+    "kcal_per_100g": 90
+  },
+  {
+    "index": 66,
+    "en": "nachos",
+    "zh": "玉米片",
+    "kcal_per_100g": 350
+  },
+  {
+    "index": 67,
+    "en": "omelette",
+    "zh": "煎蛋卷",
+    "kcal_per_100g": 150
+  },
+  {
+    "index": 68,
+    "en": "onion_rings",
+    "zh": "洋葱圈",
+    "kcal_per_100g": 350
+  },
+  {
+    "index": 69,
+    "en": "oysters",
+    "zh": "生蚝",
+    "kcal_per_100g": 80
+  },
+  {
+    "index": 70,
+    "en": "pad_thai",
+    "zh": "泰式炒河粉",
+    "kcal_per_100g": 180
+  },
+  {
+    "index": 71,
+    "en": "paella",
+    "zh": "西班牙海鲜饭",
+    "kcal_per_100g": 170
+  },
+  {
+    "index": 72,
+    "en": "pancakes",
+    "zh": "松饼",
+    "kcal_per_100g": 230
+  },
+  {
+    "index": 73,
+    "en": "panna_cotta",
+    "zh": "意式奶冻",
+    "kcal_per_100g": 250
+  },
+  {
+    "index": 74,
+    "en": "peking_duck",
+    "zh": "北京烤鸭",
+    "kcal_per_100g": 420
+  },
+  {
+    "index": 75,
+    "en": "pho",
+    "zh": "越南河粉",
+    "kcal_per_100g": 90
+  },
+  {
+    "index": 76,
+    "en": "pizza",
+    "zh": "披萨",
+    "kcal_per_100g": 260
+  },
+  {
+    "index": 77,
+    "en": "pork_chop",
+    "zh": "猪排",
+    "kcal_per_100g": 280
+  },
+  {
+    "index": 78,
+    "en": "poutine",
+    "zh": "肉汁奶酪薯条",
+    "kcal_per_100g": 300
+  },
+  {
+    "index": 79,
+    "en": "prime_rib",
+    "zh": "肋眼牛排",
+    "kcal_per_100g": 320
+  },
+  {
+    "index": 80,
+    "en": "pulled_pork_sandwich",
+    "zh": "手撕猪肉三明治",
+    "kcal_per_100g": 230
+  },
+  {
+    "index": 81,
+    "en": "ramen",
+    "zh": "拉面",
+    "kcal_per_100g": 110
+  },
+  {
+    "index": 82,
+    "en": "ravioli",
+    "zh": "意式方饺",
+    "kcal_per_100g": 200
+  },
+  {
+    "index": 83,
+    "en": "red_velvet_cake",
+    "zh": "红丝绒蛋糕",
+    "kcal_per_100g": 350
+  },
+  {
+    "index": 84,
+    "en": "risotto",
+    "zh": "意式烩饭",
+    "kcal_per_100g": 160
+  },
+  {
+    "index": 85,
+    "en": "samosa",
+    "zh": "印度咖喱角",
+    "kcal_per_100g": 300
+  },
+  {
+    "index": 86,
+    "en": "sashimi",
+    "zh": "刺身",
+    "kcal_per_100g": 130
+  },
+  {
+    "index": 87,
+    "en": "scallops",
+    "zh": "扇贝",
+    "kcal_per_100g": 100
+  },
+  {
+    "index": 88,
+    "en": "seaweed_salad",
+    "zh": "海藻沙拉",
+    "kcal_per_100g": 90
+  },
+  {
+    "index": 89,
+    "en": "shrimp_and_grits",
+    "zh": "虾仁玉米糊",
+    "kcal_per_100g": 150
+  },
+  {
+    "index": 90,
+    "en": "spaghetti_bolognese",
+    "zh": "肉酱意面",
+    "kcal_per_100g": 150
+  },
+  {
+    "index": 91,
+    "en": "spaghetti_carbonara",
+    "zh": "培根蛋意面",
+    "kcal_per_100g": 200
+  },
+  {
+    "index": 92,
+    "en": "spring_rolls",
+    "zh": "春卷",
+    "kcal_per_100g": 250
+  },
+  {
+    "index": 93,
+    "en": "steak",
+    "zh": "牛排",
+    "kcal_per_100g": 270
+  },
+  {
+    "index": 94,
+    "en": "strawberry_shortcake",
+    "zh": "草莓奶油蛋糕",
+    "kcal_per_100g": 280
+  },
+  {
+    "index": 95,
+    "en": "sushi",
+    "zh": "寿司",
+    "kcal_per_100g": 150
+  },
+  {
+    "index": 96,
+    "en": "tacos",
+    "zh": "墨西哥玉米卷",
+    "kcal_per_100g": 220
+  },
+  {
+    "index": 97,
+    "en": "takoyaki",
+    "zh": "章鱼小丸子",
+    "kcal_per_100g": 230
+  },
+  {
+    "index": 98,
+    "en": "tiramisu",
+    "zh": "提拉米苏",
+    "kcal_per_100g": 330
+  },
+  {
+    "index": 99,
+    "en": "tuna_tartare",
+    "zh": "金枪鱼塔塔",
+    "kcal_per_100g": 180
+  },
+  {
+    "index": 100,
+    "en": "waffles",
+    "zh": "华夫饼",
+    "kcal_per_100g": 290
+  }
+]

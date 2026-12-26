@@ -1,0 +1,22 @@
+{
+  "arch": "resnet50",
+  "img_size": 160,
+  "num_classes": 73,
+  "input_name": "input",
+  "output_name": "logits",
+  "layout": "NCHW",
+  "normalize": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "source_ckpt": "models/chinese.pt",
+  "best_top1": 0.7904109589041096
+}

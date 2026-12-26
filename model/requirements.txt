@@ -1,0 +1,13 @@
+# 模型运行环境
+
+# CPU 版 PyTorch（训练权重加载与 predict_example.py 使用）
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.0+cpu
+torchvision==0.24.0+cpu
+
+# 数值与图像
+numpy==2.4.6
+pillow==13.0.0
+
+# 可选：使用 ONNX 模型部署时安装
+onnxruntime==1.32.0
